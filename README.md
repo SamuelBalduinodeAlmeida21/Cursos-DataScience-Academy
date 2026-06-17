@@ -7,4 +7,4 @@ e _inteligência artificial_ (na qual estmaos **FARTOS**).
 
 [Fundamentos de Data Science e Inteligência Artificial](https://www.datascienceacademy.com.br/course/fundamentos-de-data-science-e-inteligencia-artificial)
 
-Conforme o andar do curso, provavelmente irei adicionando alguns projetos, mas o principal é produzir um dicionário para poder ter uma "colinha" para usar no trabalho
+Conforme o andar do curso, provavelmente irei adicionando alguns projetos, mas o principal é produzir um dicionário para poder ter uma "colinha" para usar no trabalho.
