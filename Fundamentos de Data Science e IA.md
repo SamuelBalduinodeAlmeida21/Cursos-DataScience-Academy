@@ -106,3 +106,58 @@ A entrega varia conforme objetivo, público alvo e contexto do negócio - a defi
 
 
 ## 6. Ciência de Dados e Estatística
+
+- *DataScience x Estatística*
+
+    Estátistica fornece a base teórica e técnicas fundamentais para Ciência de Dados.
+
+- Qual a diferença entre ***Ciência de Dados*** e ***Estatística***?
+
+    Pontos importantes a serem lembrados é que estatística é um do componentes usados dentro da ciência de dados, por isso o estatístico não se denomina Cientista de Dados, tanto que muitos estatísticos depois de formados se especializam em programação, computação e ciência de dados.
+
+- **Definindo Estatística**
+
+    Estatística é a ciência que coleta, organiza, analisa e einterpreta e apresenta dados com o objetivo de auxiliar na tomada de decisões.
+
+    Ela Utiliza métodos matemáticos para resumir informações e inferir características de uma população a partir de uma amostra, permitindo compreensão de fenômenos e a previsão de comportamentos futuros. *A análise estatística é um dos pilares da Ciência de Dados*.
+
+- **Principais categorias da Estatística**
+
+    A estatística pode ser dividida em *duas grandes categorias*:
+
+        - Estatística Descritiva: É um pouco mais simples, poré continua a ser importante, é um descritivo de dados, com média, mediana e etc... por ex: num modelo de ML preciso pré descrever os dados, usamos a descritiva é para isso;
+
+        - Estatística Inferencial: Um pouco mais avançada, você parte de uma amostra, para fazer inferência de uma população - *desclaimer: conceito de inferência na raiz é o processo de deduzir uma conclusão lógica a partir de evidências, premissas ou dados disponíveis*;
+
+- Detalhando um pouco mais das principais categorias de estatística
+
+    A estatística ***Descritiva***, foca em resumir e descrever os principais aspectos de um conjunto de dados, Innclui medidas como média, mediana, moda, desvio padrão, variância e a vizualização dos dados através de gráficos, tabelas e histogramas.
+
+    A estatística ***Inferencial***, envolve fazer previsões ou inferências sobre uma população com base em uma amostra de dados, Utiliza técnicas como estimativas de intervalos de confiança, testes de hipóteses, regressão e análise variância.
+
+- **Conceitos Fundamentais da Estatística**
+    
+    - População e Amostra;
+    - Variáveis;
+    - Correlação e Regressão;
+    - Probabilidade;
+
+Detalhes de Cada conceito da Estatística:
+
+- ***População***: O conjunto completo de itens ou ecentos de interesse.
+
+- ***Amostra***: Um subconjunto da população selecionado para análise.
+
+- ***Probabilidade***: é usada para quantificar a incerteza e é a base para a estatístic
+inferencial;
+
+- *Variáveis ***Quantitativas****: Variáveis numéricas que podem representar  medidas o
+contagens;
+
+- *Variáveis ***Qualitativas****: Variáveis categóricas que descrevem características (po
+exemplo: cor dos olhos, gênero)
+
+- ***Correlação***: Medida da força e direção de duas variáveis.
+
+- ***Regressão***: Análise que descreve a relação entre uma variável dependente e uma ou mais 
+variáveis independentes.
